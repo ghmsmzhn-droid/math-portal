@@ -1,0 +1,58 @@
+<!--
+  بوابة الرياضيات التعليمية — أداة HTML مستقلة لبلوجر
+  الصق الملف كاملًا في: التخطيط ← إضافة أداة ← HTML/JavaScript.
+  لا تعدّل إلا الروابط التي تبدأ بـ REPLACE_WITH عند إنشاء صفحاتك الداخلية.
+-->
+<div class="mgw" dir="rtl">
+  <style>
+    .mgw{--mgw-ink:#243447;--mgw-muted:#667085;--mgw-paper:#fffdf9;--mgw-line:#e8e5de;--mgw-orange:#e58a3a;--mgw-orange-dark:#b9570c;--mgw-soft:#f4f6f8;font-family:Tahoma,Arial,sans-serif;color:var(--mgw-ink);line-height:1.8;text-align:right;box-sizing:border-box}.mgw *{box-sizing:border-box}.mgw a{text-decoration:none}.mgw-wrap{max-width:1120px;margin:26px auto 42px;padding:0 14px}.mgw-hero{overflow:hidden;border:1px solid var(--mgw-line);border-radius:24px;background:linear-gradient(135deg,#fff 0%,#fff 57%,#fff3e6 100%);padding:30px;position:relative}.mgw-hero:after{content:'∠';position:absolute;left:5%;bottom:-42px;color:rgba(229,138,58,.22);font-family:serif;font-size:176px;line-height:1}.mgw-kicker{margin:0;color:var(--mgw-orange-dark);font-size:12px;font-weight:700}.mgw h1{margin:9px 0 0;color:var(--mgw-ink);font-size:28px;line-height:1.65}.mgw-lead{max-width:600px;margin:10px 0 0;color:var(--mgw-muted);font-size:15px;position:relative;z-index:1}.mgw-grade-nav{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px;position:relative;z-index:1}.mgw-grade-nav a{padding:8px 13px;border:1px solid var(--mgw-line);border-radius:999px;background:#fff;color:var(--mgw-ink);font-size:13px;font-weight:700}.mgw-grade-nav a:first-child{border-color:var(--mgw-orange);background:var(--mgw-orange);color:#fff}.mgw-block{margin-top:34px}.mgw-section-title{margin:0;color:var(--mgw-ink);font-size:21px;line-height:1.8}.mgw-section-desc{margin:5px 0 0;color:var(--mgw-muted);font-size:14px}.mgw-grade-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:16px}.mgw-grade-card{min-height:160px;border:1px solid var(--mgw-line);border-radius:18px;background:#fff;padding:18px;display:flex;flex-direction:column}.mgw-grade-card h3{margin:0;color:var(--mgw-ink);font-size:16px}.mgw-grade-card p{margin:7px 0 0;color:var(--mgw-muted);font-size:13px}.mgw-grade-card a{display:inline-block;margin-top:auto;padding-top:13px;color:var(--mgw-orange-dark);font-size:13px;font-weight:700}.mgw-resource-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:16px}.mgw-resource{border:1px solid var(--mgw-line);border-radius:18px;background:#fff;padding:18px}.mgw-resource .mgw-icon{display:grid;place-items:center;width:41px;height:41px;border-radius:12px;background:#fff0e1;color:var(--mgw-orange-dark);font-size:18px}.mgw-resource h3{margin:13px 0 0;color:var(--mgw-ink);font-size:15px}.mgw-resource p{margin:6px 0 0;color:var(--mgw-muted);font-size:13px}.mgw-resource a{display:inline-block;margin-top:14px;color:var(--mgw-orange-dark);font-size:13px;font-weight:700}.mgw-excellence{display:grid;grid-template-columns:180px 1fr;overflow:hidden;border:1px solid #f0d8be;border-radius:20px;background:#fff8f1;margin-top:34px}.mgw-excellence-label{padding:22px;background:var(--mgw-ink);color:#fff}.mgw-excellence-label small{color:#f6b569;font-weight:700}.mgw-excellence-label h2{margin:5px 0 0;font-size:17px}.mgw-excellence-copy{padding:22px}.mgw-excellence-copy strong{color:var(--mgw-orange-dark);font-size:13px}.mgw-excellence-copy p{margin:5px 0 0;color:#475467;font-size:14px}@media(max-width:760px){.mgw-wrap{padding:0 7px}.mgw-hero{padding:23px}.mgw h1{font-size:23px}.mgw-grade-grid,.mgw-resource-grid{grid-template-columns:1fr}.mgw-excellence{grid-template-columns:1fr}.mgw-excellence-label{padding:17px}.mgw-section-title{font-size:19px}}
+  </style>
+
+  <div class="mgw-wrap">
+    <section class="mgw-hero">
+      <p class="mgw-kicker">بوابة مرتبة للمرحلة الثانوية</p>
+      <h1>تعلّم الرياضيات بخطوات أوضح.</h1>
+      <p class="mgw-lead">شروحات وملخصات واختبارات وألعاب تعليمية، مرتبة بحسب صفك الدراسي حتى تصل إلى ما تحتاجه بلا تشتت.</p>
+      <nav class="mgw-grade-nav" aria-label="الصفوف الدراسية">
+        <a href="#mgw-first">الأول الثانوي</a>
+        <a href="#mgw-second">الثاني الثانوي</a>
+        <a href="#mgw-third">الثالث الثانوي</a>
+      </nav>
+    </section>
+
+    <section class="mgw-block">
+      <h2 class="mgw-section-title">اختر صفك الدراسي</h2>
+      <p class="mgw-section-desc">ابدأ بالصف، ثم انتقل مباشرة إلى الملخص أو الاختبار أو الشرح.</p>
+      <div class="mgw-grade-grid">
+        <article class="mgw-grade-card" id="mgw-first"><h3>الصف الأول الثانوي</h3><p>موارد تأسيسية في المنطق الرياضي والقوى والأُسس.</p><a href="#mgw-first-resources">استعرض الموارد ←</a></article>
+        <article class="mgw-grade-card" id="mgw-second"><h3>الصف الثاني الثانوي</h3><p>ملخصات واختبارات لوحدة الدالة الحقيقية والدوال الدورية.</p><a href="#mgw-second-resources">استعرض الموارد ←</a></article>
+        <article class="mgw-grade-card" id="mgw-third"><h3>الصف الثالث الثانوي</h3><p>سيضاف محتوى هذا الصف بالتدريج مع بدء إعداد موارده.</p><a href="REPLACE_WITH_GRADE_3_PAGE_URL">الصف الثالث قريبًا ←</a></article>
+      </div>
+    </section>
+
+    <section class="mgw-block" id="mgw-first-resources">
+      <h2 class="mgw-section-title">موارد الصف الأول الثانوي</h2>
+      <p class="mgw-section-desc">تفتح الموارد الخارجية في نافذة جديدة حتى يبقى موقعك مفتوحًا.</p>
+      <div class="mgw-resource-grid">
+        <article class="mgw-resource"><div class="mgw-icon">↓</div><h3>ملخص المنطق الرياضي</h3><p>ملخص جاهز للمراجعة، يفتح في مستند مستقل.</p><a href="https://docs.google.com/document/d/1K_yMBppeKemd9LCojTVYCZ56OUHi0AthCS8C5XaVZZY/edit?usp=drivesdk" rel="noopener" target="_blank">فتح الملخص ↗</a></article>
+        <article class="mgw-resource"><div class="mgw-icon">✎</div><h3>اختبار المنطق الرياضي</h3><p>اختبار تفاعلي للتدريب والمراجعة.</p><a href="https://notebook.google.com/notebook/b26837a2-d1e4-479e-b169-2d65ab6a77ee/artifact/e9513da1-4b15-4252-9d58-c9ab2e847f52?utm_source=nlm_web_share&amp;utm_medium=google_oo&amp;utm_campaign=art_share_1" rel="noopener" target="_blank">بدء الاختبار ↗</a></article>
+        <article class="mgw-resource"><div class="mgw-icon">▱</div><h3>شرح القوى الصحيحة</h3><p>شرح منظم يفتح في مستند خارجي.</p><a href="https://docs.google.com/document/d/1ZyYTFJerF963Q3KEc1wj-SI0ZzsGsHvklVKdaZ5gRWs/edit?usp=drivesdk" rel="noopener" target="_blank">فتح الشرح ↗</a></article>
+      </div>
+    </section>
+
+    <section class="mgw-block" id="mgw-second-resources">
+      <h2 class="mgw-section-title">موارد الصف الثاني الثانوي</h2>
+      <p class="mgw-section-desc">الدالة الحقيقية هي أول وحدة تمت إضافتها للصف الثاني.</p>
+      <div class="mgw-resource-grid">
+        <article class="mgw-resource"><div class="mgw-icon">↓</div><h3>ملخص الدالة الحقيقية</h3><p>ملخص الوحدة الثانية، يفتح في مستند مستقل.</p><a href="https://docs.google.com/document/d/14l3xYI9EXjiDqTjm7CA0DCGVVgajdFSHoM07PIonPKw/edit?usp=drivesdk" rel="noopener" target="_blank">فتح الملخص ↗</a></article>
+        <article class="mgw-resource"><div class="mgw-icon">✎</div><h3>اختبار الدوال الحقيقية</h3><p>اختبار تفاعلي لوحدة الدوال الحقيقية.</p><a href="https://notebook.google.com/notebook/755a4d15-1a66-4354-9d78-950cede9b67c/artifact/b213230f-eb62-4d9e-b2ac-8b3925ec52f0?utm_source=nlm_web_share&amp;utm_medium=google_oo&amp;utm_campaign=art_share_1" rel="noopener" target="_blank">بدء الاختبار ↗</a></article>
+        <article class="mgw-resource"><div class="mgw-icon">▱</div><h3>الدالة الدورية</h3><p>أنشئ صفحة داخلية لهذا الدرس ثم ضع رابطها هنا لاحقًا.</p><a href="REPLACE_WITH_PERIODIC_FUNCTION_LESSON_URL">قراءة الشرح ←</a></article>
+      </div>
+    </section>
+
+    <section class="mgw-excellence">
+      <div class="mgw-excellence-label"><small>ركن التفوق</small><h2>مهارة صغيرة تصنع فرقًا كبيرًا.</h2></div>
+      <div class="mgw-excellence-copy"><strong>نصيحة هذا الأسبوع</strong><p>لا تبدأ بحل المسألة فورًا؛ اقرأ المطلوب، حدّد المعطيات، ثم اكتب أول خطوة تعرفها بوضوح.</p></div>
+    </section>
+  </div>
+</div>
