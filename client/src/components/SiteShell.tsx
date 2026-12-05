@@ -21,6 +21,7 @@ function isPrimaryActive(path: string, href: string) {
 export function SiteShell({ children }: { children: ReactNode }) {
   const [menuOpen, setMenuOpen] = useState(false);
   const [location] = useLocation();
+  const logoSrc = `${import.meta.env.BASE_URL}assets/math-gateway-logo.svg`;
 
   return (
     <div className="min-h-screen overflow-x-hidden bg-[#fffdf9] text-[#243447]" dir="rtl">
@@ -29,7 +30,7 @@ export function SiteShell({ children }: { children: ReactNode }) {
           <Link href="/" className="group flex shrink-0 items-center gap-3" aria-label="العودة إلى الرئيسية">
             <img
               className="h-11 w-11 rounded-[14px] object-contain transition-transform duration-200 group-hover:-rotate-3 group-hover:scale-105"
-              src="/manus-storage/math-gateway-logo_52cf0d08.png"
+              src={logoSrc}
               alt="علامة بوابة الرياضيات التعليمية"
             />
             <span className="leading-tight">
@@ -111,7 +112,7 @@ export function SiteShell({ children }: { children: ReactNode }) {
         <div className="container grid gap-8 py-10 sm:grid-cols-[1.2fr_1fr]">
           <div>
             <div className="flex items-center gap-2.5">
-              <img className="h-9 w-9 object-contain" src="/manus-storage/math-gateway-logo_52cf0d08.png" alt="" />
+              <img className="h-9 w-9 object-contain" src={logoSrc} alt="" />
               <span className="font-kufi text-sm font-bold">بوابة الرياضيات التعليمية</span>
             </div>
             <p className="mt-3 max-w-lg text-sm leading-7 text-[#667085]">بوابة منظمة لطلاب المرحلة الثانوية، تجمع الدروس والملخصات والاختبارات في طريق واضح من الفهم إلى التدريب.</p>

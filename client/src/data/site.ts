@@ -38,9 +38,9 @@ export type Lesson = {
 };
 
 export const grades: Grade[] = [
-  { id: "1", shortName: "الأول الثانوي", name: "الصف الأول الثانوي", description: "موارد مرتبة تساعدك على بناء أساس قوي خطوة بخطوة.", accent: "blue", image: "/manus-storage/math-gateway-grade-one_a5170227.jpg", icon: NotebookPen },
-  { id: "2", shortName: "الثاني الثانوي", name: "الصف الثاني الثانوي", description: "شروحات ومراجعات منظمة لمتابعة وحداتك بثقة.", accent: "sage", image: "/manus-storage/math-gateway-grade-two_39e89f4c.jpg", icon: BookOpenCheck },
-  { id: "3", shortName: "الثالث الثانوي", name: "الصف الثالث الثانوي", description: "مراجعة مركزة وتدريب واضح للاستعداد للاختبارات.", accent: "plum", image: "/manus-storage/math-gateway-grade-three_1a2df6ba.jpg", icon: Trophy },
+  { id: "1", shortName: "الأول الثانوي", name: "الصف الأول الثانوي", description: "موارد مرتبة تساعدك على بناء أساس قوي خطوة بخطوة.", accent: "blue", image: `${import.meta.env.BASE_URL}assets/math-gateway-grade-one.svg`, icon: NotebookPen },
+  { id: "2", shortName: "الثاني الثانوي", name: "الصف الثاني الثانوي", description: "شروحات ومراجعات منظمة لمتابعة وحداتك بثقة.", accent: "sage", image: `${import.meta.env.BASE_URL}assets/math-gateway-grade-two.svg`, icon: BookOpenCheck },
+  { id: "3", shortName: "الثالث الثانوي", name: "الصف الثالث الثانوي", description: "مراجعة مركزة وتدريب واضح للاستعداد للاختبارات.", accent: "plum", image: `${import.meta.env.BASE_URL}assets/math-gateway-grade-three.svg`, icon: Trophy },
 ];
 
 export const resourceTypes = [

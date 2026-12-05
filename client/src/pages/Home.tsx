@@ -24,7 +24,7 @@ export default function Home() {
               <p className="mt-6 text-xs leading-6 text-[#7b8494]">ابدأ بالصف، ثم اختر الخدمة: ملخصات أو اختبارات أو ألعاب تفاعلية.</p>
             </div>
             <div className="relative min-h-[230px] overflow-hidden bg-[#f3f0eb] lg:min-h-full">
-              <img className="h-full w-full object-cover object-right" src="/manus-storage/math-gateway-hero_9259b467.jpg" alt="أدوات دراسة هندسية هادئة" />
+              <img className="h-full w-full object-cover object-right" src={`${import.meta.env.BASE_URL}assets/math-gateway-hero.svg`} alt="أدوات دراسة هندسية هادئة" />
               <div className="absolute inset-0 bg-gradient-to-l from-transparent via-transparent to-white/25 lg:bg-gradient-to-r" />
             </div>
           </div>

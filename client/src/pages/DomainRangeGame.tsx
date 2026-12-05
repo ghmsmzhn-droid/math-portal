@@ -45,7 +45,7 @@ export default function DomainRangeGame() {
         <Link href="/grade/2/games" className="inline-flex items-center gap-1 rounded-full border border-[#d7e0e9] bg-white/90 px-4 py-2 text-xs font-bold text-[#36536b] shadow-sm transition hover:border-[#e58a3a] hover:text-[#b65a15]"><ChevronLeft size={16} />العودة إلى ألعاب الثاني الثانوي</Link>
         <section className="mt-4 overflow-hidden rounded-[30px] border border-white/70 bg-white/90 shadow-[0_24px_70px_rgba(28,50,74,.16)] backdrop-blur-sm">
           <header className="relative overflow-hidden bg-[#17324d] px-6 py-7 text-white sm:px-10">
-            <img src="/manus-storage/domain-range-game-reference_c5b58d80.jpg" alt="مرجع بصري للعبة المجال والمدى" className="absolute inset-0 h-full w-full object-cover opacity-20" />
+            <img src={`${import.meta.env.BASE_URL}assets/math-gateway-hero.svg`} alt="مرجع بصري للعبة المجال والمدى" className="absolute inset-0 h-full w-full object-cover opacity-20" />
             <div className="relative flex flex-wrap items-start justify-between gap-4">
               <div><span className="inline-flex items-center gap-1 rounded-full bg-white/15 px-3 py-1 text-xs font-bold text-[#ffe2bf]"><Sparkles size={14} />بطاقة تدريب تفاعلية</span><h1 className="mt-3 font-kufi text-2xl font-bold sm:text-3xl">تحدي المجال والمدى</h1><p className="mt-2 text-sm leading-7 text-white/80">اختر المجموعة الصحيحة في كل علاقة، واكتشف الفرق بين المجال والمدى.</p></div>
               <div className="rounded-2xl border border-white/15 bg-white/10 px-4 py-3 text-center"><span className="block font-kufi text-2xl font-bold text-[#ffe2bf]">{new Intl.NumberFormat("ar-EG").format(score)}</span><span className="text-xs font-bold text-white/75">نقطة</span></div>
